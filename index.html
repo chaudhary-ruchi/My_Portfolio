@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ruchi Chaudhary - Aspiring Full Stack Developer Portfolio">
+    <title>Ruchi Chaudhary | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Ruchi<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero section">
+            <div class="hero-content reveal">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hi, I'm <span>Ruchi Chaudhary</span></h1>
+
+                <h2>Aspiring <span id="typing-text">Full Stack Developer</span></h2>
+
+                <p>
+                    I am a BSc IT student passionate about programming,
+                    web development and creating useful digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore My Work ↗</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/chaudhary-ruchi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://linkedin.com/in/ruchi-chaudhary-291370418" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+            </div>
+
+            <div class="hero-card reveal">
+                <div class="code-window">
+                    <div class="window-dots">● ● ●</div>
+                    <pre><code>const developer = {
+  name: "Ruchi",
+  role: "Full Stack Developer",
+  passion: "Coding",
+  learning: "Every day"
+};
+
+console.log(developer);</code></pre>
+                </div>
+                <div class="floating-tag">✦ Always Learning</div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-card reveal">
+                <h3>Aspiring Full Stack Developer</h3>
+                <p>
+                    I am pursuing Bachelor of Science in Information Technology
+                    at Saket College of Arts, Commerce & Science,
+                    Mumbai University. I enjoy learning programming,
+                    exploring new technologies and building practical projects.
+                    My goal is to grow as a software developer.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY TECHNOLOGIES</p>
+                <h2>My <span>Skills</span></h2>
+            </div>
+
+            <div class="skills-grid reveal">
+                <div class="skill-card"><span>🌐</span><h3>HTML5</h3></div>
+                <div class="skill-card"><span>🎨</span><h3>CSS3</h3></div>
+                <div class="skill-card"><span>⚡</span><h3>JavaScript</h3></div>
+                <div class="skill-card"><span>☕</span><h3>Java</h3></div>
+                <div class="skill-card"><span>🗄️</span><h3>MySQL</h3></div>
+                <div class="skill-card"><span>🐙</span><h3>Git & GitHub</h3></div>
+            </div>
+
+            <p class="learning-note">Currently exploring React.js and Spring Boot</p>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+                <p>Some projects I have created while learning development.</p>
+            </div>
+
+            <div class="project-grid" id="project-list"></div>
+        </section>
+
+        <section id="education" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+                <h2>My <span>Education</span></h2>
+            </div>
+
+            <div class="education-card reveal">
+                <p class="education-year">2024 – 2027</p>
+                <h3>Bachelor of Science in Information Technology</h3>
+                <p>Saket College of Arts, Commerce & Science</p>
+                <p>Mumbai University</p>
+                <span class="education-status">Currently Pursuing</span>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Get In <span>Touch</span></h2>
+                <p>Let's connect and explore opportunities to learn and grow.</p>
+            </div>
+
+            <div class="contact-card reveal">
+                <a href="https://github.com/chaudhary-ruchi" target="_blank" rel="noopener noreferrer" class="btn primary-btn">GitHub ↗</a>
+                <a href="https://linkedin.com/in/ruchi-chaudhary-291370418" target="_blank" rel="noopener noreferrer" class="btn secondary-btn">LinkedIn ↗</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#home" class="logo">Ruchi<span>.</span></a>
+        <p>Designed & Built by Ruchi Chaudhary</p>
+        <p>© <span id="year"></span> All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
